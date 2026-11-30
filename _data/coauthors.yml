@@ -25,3 +25,7 @@
 "van alebeek":
   - firstname: ["Carmen", "van Alebeek", "Carmen van Alebeek", "C.", "{van Alebeek}, Carmen", "{van Alebeek}"]
     url: https://carmenvanalebeek.nl
+
+"van dijk":
+  - firstname: ["Rozemarijn", "van Dijk", "Rozemarijn van Dijk", "R.", "{van Dijk}, Rozemarijn", "{van Dijk}"]
+    url: https://www.rozemarijnvandijk.eu
